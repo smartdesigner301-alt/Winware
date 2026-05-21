@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <!-- WinWare Text -->
+  <g id="logo-text">
+    <!-- WIN -->
+    <text x="130" y="280" font-family="Arial, sans-serif" font-size="200" font-weight="bold" fill="#C41E3A" stroke="#000" stroke-width="2">WIN</text>
+    
+    <!-- Atom symbol -->
+    <g id="atom" transform="translate(450, 200)">
+      <!-- Orbits -->
+      <ellipse cx="0" cy="0" rx="60" ry="40" fill="none" stroke="#2ECC71" stroke-width="3" transform="rotate(0)"/>
+      <ellipse cx="0" cy="0" rx="60" ry="40" fill="none" stroke="#2ECC71" stroke-width="3" transform="rotate(60)"/>
+      <ellipse cx="0" cy="0" rx="60" ry="40" fill="none" stroke="#2ECC71" stroke-width="3" transform="rotate(120)"/>
+      <!-- Center nucleus -->
+      <circle cx="0" cy="0" r="8" fill="#C41E3A"/>
+    </g>
+    
+    <!-- Red line connecting -->
+    <line x1="380" y1="240" x2="480" y2="220" stroke="#C41E3A" stroke-width="4"/>
+    <line x1="520" y1="220" x2="620" y2="240" stroke="#C41E3A" stroke-width="4"/>
+    
+    <!-- WARE -->
+    <text x="650" y="280" font-family="Arial, sans-serif" font-size="200" font-weight="bold" fill="#C41E3A" stroke="#000" stroke-width="2">WARE</text>
+    
+    <!-- Star -->
+    <g id="star" transform="translate(310, 100)">
+      <polygon points="0,-40 10,-15 40,-15 20,5 30,35 0,15 -30,35 -20,5 -40,-15 -10,-15" fill="#C41E3A" stroke="#000" stroke-width="1"/>
+    </g>
+  </g>
+  
+  <!-- Registered Trademark -->
+  <circle cx="1050" cy="180" r="35" fill="none" stroke="#000" stroke-width="2"/>
+  <text x="1050" y="195" font-family="Arial" font-size="50" font-weight="bold" fill="#000" text-anchor="middle">®</text>
+</svg>
